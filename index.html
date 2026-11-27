@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kim javob beradi?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="stage">
+      <h1>Kim javob beradi?</h1>
+      <div class="wheel-wrap">
+        <div class="pointer" aria-hidden="true"></div>
+        <canvas id="wheel" width="560" height="560" aria-label="Ismlar g'ildiragi"></canvas>
+        <button id="spinBtn" class="spin">Aylantirish</button>
+      </div>
+      <p id="result" class="result" aria-live="polite">Aylantirish tugmasini bosing</p>
+    </section>
+
+    <aside class="panel">
+      <label for="names">Guruhdoshlar ro‘yxati <span>(har qatorda bitta ism)</span></label>
+      <textarea id="names" rows="12" spellcheck="false"></textarea>
+      <label class="check">
+        <input type="checkbox" id="removeWinner">
+        Javob bergan ro‘yxatdan chiqarilsin
+      </label>
+      <div class="row">
+        <button id="saveBtn" class="ghost">Ro‘yxatni yangilash</button>
+        <button id="resetBtn" class="ghost">Boshiga qaytarish</button>
+      </div>
+      <p id="count" class="count"></p>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
