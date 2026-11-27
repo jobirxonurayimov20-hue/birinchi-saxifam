@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kim javob beradi?
 
 Guruhdoshlar ro‘yxatidan tasodifiy bitta ismni aylanuvchi g‘ildirak yordamida tanlaydigan kichik veb-loyiha.
@@ -18,3 +19,7 @@ Guruhdoshlar ro‘yxatidan tasodifiy bitta ismni aylanuvchi g‘ildirak yordamid
 
 ## Texnologiyalar
 HTML, CSS, JavaScript (Canvas API)
+=======
+# birinchi-saxifam
+1111
+>>>>>>> 14986c698449de64dc0350344a846657e1f70cfc
